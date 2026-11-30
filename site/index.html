@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Brand’s Amma — Not your average agency</title>
+<link rel="icon" href="assets/tba-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.pg{font-family:'Roboto',sans-serif;color:#000;background:#F0F5FA;max-width:1440px;margin:0 auto}
+.h{font-family:'Hammersmith One','Roboto',sans-serif;font-weight:400;margin:0;text-transform:uppercase;line-height:.95}
+.lb{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6E;font-weight:500}
+.sec{padding:96px 56px;border-top:2px solid #000}
+.ph{position:relative;border:3px double #B5820B;background:#fff;display:flex;align-items:center;justify-content:center;color:#6E6E6E;font-size:12px;letter-spacing:.12em;text-transform:uppercase;text-align:center;padding:12px;box-sizing:border-box}
+.bar{height:14px;background:#FCB608;width:100%}
+.chip{border:2px solid #000;border-radius:999px;padding:10px 20px;font-size:14px;text-transform:uppercase;letter-spacing:.08em;background:#fff}
+.nav a{color:#000;text-decoration:none;font-size:14px;text-transform:uppercase;letter-spacing:.1em;padding:12px 0}
+.nav a:hover{color:#C41E24}
+.btn{display:inline-block;background:#000;color:#fff;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;padding:18px 32px;border-radius:999px;text-decoration:none;letter-spacing:.06em}
+.btn:hover{background:#C41E24}
+.card{border:2px solid #000;background:#fff;padding:28px;display:flex;flex-direction:column;gap:14px}
+.g{display:grid;gap:24px}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes fadeup{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
+@keyframes zoom{from{transform:scale(.88);clip-path:inset(8% 6% 8% 6%)}to{transform:scale(1);clip-path:inset(0)}}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+.mq{background:#000;color:#FCB608;overflow:hidden;white-space:nowrap;padding:10px 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+.mq div{display:inline-block;animation:mq 28s linear infinite}
+.mq:hover div{animation-play-state:paused}
+.mq span{padding:0 28px}
+.nav{position:sticky;top:0;background:#F0F5FA;z-index:5}
+.bar{transform-origin:left;animation:bar 1.1s cubic-bezier(.7,0,.2,1) both}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) .2s both}
+.card,.chip,.btn,.ph{transition:transform .35s cubic-bezier(.2,.7,.2,1),background .35s,color .35s,box-shadow .35s}
+.card:hover{transform:translate(-6px,-6px);box-shadow:8px 8px 0 #000}
+.chip:hover{background:#FCB608;transform:rotate(-3deg)}
+.btn:hover{transform:translateY(-4px)}
+.ph:hover{border-color:#C41E24}
+.say{transition:background .35s,color .35s}
+.say:hover{background:#FCB608;color:#000}
+.say:hover .lb{color:#000}
+@supports(animation-timeline:view()){
+.sec>*,.rv{animation:fadeup linear both;animation-timeline:view();animation-range:entry 0% cover 28%}
+.zoom{animation:zoom linear both;animation-timeline:view();animation-range:entry 0% cover 45%}
+}
+.xp{border:2px solid #000;background:#fff;padding:0 28px 28px;max-width:560px}
+.xp summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;padding:24px 0 0;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;font-size:24px}
+.xp summary::-webkit-details-marker{display:none}
+.xp .pl{display:inline-flex;width:40px;height:40px;border-radius:50%;background:#FCB608;align-items:center;justify-content:center;transition:transform .35s}
+.xp[open] .pl{transform:rotate(45deg)}
+.xp[open]>div{animation:fadeup .5s both}
+.str{position:relative;padding-top:28px}
+.str:before{content:"";position:absolute;top:10px;left:-56px;right:-56px;height:2px;background:#000}
+.bd{display:block;height:400px;perspective:1100px;transform-origin:50% 0;transform:rotate(var(--r));animation:sway 5s ease-in-out var(--d) infinite;text-decoration:none;color:#000;position:relative}
+.bd:before{content:"";position:absolute;top:-24px;left:50%;width:14px;height:30px;margin-left:-7px;background:#000;border-radius:4px;z-index:2}
+.bi{position:relative;width:100%;height:100%;transition:transform .9s cubic-bezier(.2,.7,.2,1);transform-style:preserve-3d}
+.bd:hover .bi,.bd:focus-visible .bi{transform:rotateY(180deg)}
+.bd:hover{animation-play-state:paused}
+.fc{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;background:#fff;border:2px solid #000;padding:18px;display:flex;flex-direction:column;gap:6px;box-shadow:6px 6px 0 #000}
+.bk{transform:rotateY(180deg);background:linear-gradient(135deg,#FCB608 0%,#fff 45%,#F0F5FA 62%,#FCB608 100%);background-size:200% 200%;animation:holo 4s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(calc(var(--r) - 1.6deg))}50%{transform:rotate(calc(var(--r) + 1.6deg))}}
+@keyframes holo{50%{background-position:100% 100%}}
+@media(max-width:900px){.str{grid-template-columns:repeat(2,1fr)!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media(max-width:900px){.g{grid-template-columns:1fr!important}.sec{padding:64px 24px}}
+
+html{scroll-behavior:smooth}
+section[id],footer[id]{scroll-margin-top:96px}
+.pg{overflow-x:clip}
+/* header */
+.nav{display:flex;align-items:center;gap:36px;padding:14px 56px}
+.nav .logo{padding:0;flex:none}
+.nav .logo img{height:56px;display:block}
+.nav .links{display:flex;gap:36px;align-items:center;margin-left:auto}
+.nav a.cta{background:#C41E24;color:#fff;padding:12px 22px;font-family:'Hammersmith One',sans-serif;white-space:nowrap}
+.nav a.cta:hover{background:#000;color:#fff}
+/* hamburger (mobile only) */
+.burger{display:none;flex:none;position:relative;width:44px;height:44px;border:2px solid #000;background:#fff;cursor:pointer;padding:0}
+.burger span,.burger span:before,.burger span:after{position:absolute;left:10px;width:20px;height:2px;background:#000;transition:transform .3s,top .3s,background .3s}
+.burger span{top:19px}
+.burger span:before,.burger span:after{content:"";left:0}
+.burger span:before{top:-6px}
+.burger span:after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
+
+@media(max-width:900px){
+.nav{padding:10px 20px;gap:12px}
+.nav .logo img{height:44px}
+.nav a.cta{padding:10px 14px;font-size:13px;margin-left:auto}
+.js .burger{display:block}
+.js .nav .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:4px 20px 16px;background:#F0F5FA;border-bottom:2px solid #000;box-shadow:0 12px 24px rgba(0,0,0,.12)}
+.js .nav .links.open{display:flex}
+.nav .links a{padding:16px 0;font-size:16px;border-bottom:1px solid rgba(0,0,0,.15)}
+.nav .links a:last-child{border-bottom:0}
+html:not(.js) .nav{flex-wrap:wrap}
+/* hero */
+#hero{padding:40px 24px 0!important}
+#hero>.lb{flex-wrap:wrap;gap:6px 16px}
+#hero h1{font-size:max(44px,14vw)!important;margin:20px 0!important}
+#hero p{font-size:18px!important}
+#hero .g>div{justify-content:flex-start!important}
+#hero .ph{height:280px!important;margin-top:40px!important}
+#services{margin-top:64px!important}
+.sec h2.h{font-size:11vw!important}
+#brief h2.h{font-size:15vw!important}
+.card .ph{height:100px!important}
+/* results strip: stack with horizontal dividers */
+#work .card{border-right:0!important;border-bottom:2px solid #000!important;padding:28px 24px!important}
+#work .card:last-child{border-bottom:0!important}
+/* team cards: two per row, shorter */
+.str.g{grid-template-columns:repeat(2,1fr)!important;gap:28px 16px!important}
+.str:before{left:-24px;right:-24px}
+.bd{height:260px}
+.fc{padding:12px;gap:4px;box-shadow:4px 4px 0 #000}
+.fc b.h{font-size:15px!important;margin-top:8px!important}
+.fc .lb{font-size:10px;letter-spacing:.08em}
+.fc .ph[style*="96px"]{width:64px!important;height:64px!important}
+.xp{padding:0 20px 20px}
+.xp summary{font-size:20px}
+}
+@media(max-width:360px){.str.g{grid-template-columns:1fr!important}.bd{height:300px}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="pg" data-canvas-width="1440" data-canvas-height="3400" data-document-role="page" data-label="Homepage wireframe">
+
+<div class="mq" aria-label="Brand thinking, brand building. India, Europe, Kenya"><div><span>Brand thinking, brand building</span><span>India · Europe · Kenya</span><span>Not your average agency</span><span>Amma says: your logo isn’t the strategy</span><span>Brand thinking, brand building</span><span>India · Europe · Kenya</span><span>Not your average agency</span><span>Amma says: your logo isn’t the strategy</span></div></div>
+<header class="nav">
+<a class="logo" href="index.html" aria-current="page"><img src="assets/tba-logo.png" alt="The Brand’s Amma"></a>
+<nav class="links" id="menu" aria-label="Main"><a href="about.html">About</a><a href="about.html#services">Services</a><a href="#work">Work</a></nav>
+<a class="cta" href="#brief">Talk to Amma</a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
+</header>
+<div class="bar"></div>
+
+<section id="hero" style="padding:72px 56px 0">
+<div style="display:flex;justify-content:space-between" class="lb"><span>Fold 01 / Hero</span><span>Brand and marketing consultancy</span></div>
+<h1 class="h rise" style="font-size:clamp(56px,11vw,168px);margin:24px 0">Not your<br>average<br><span style="color:#C41E24">agency.</span></h1>
+<div class="g" style="grid-template-columns:1.2fr 1fr;align-items:end">
+<p style="font-size:22px;line-height:1.5;margin:0;max-width:600px">We’re The Brand’s Amma, a brand and marketing consultancy. We build brand identities, make films and run campaigns. Expect us to ask what the ad money actually sold.</p>
+<div style="display:flex;gap:16px;flex-wrap:wrap;justify-content:flex-end"><a class="btn" style="background:#FCB608;color:#000" href="#work">See our work</a><a class="btn" href="#brief">Talk to Amma</a></div>
+</div>
+<div class="ph zoom" style="height:520px;margin-top:56px">[ Hero visual: statue with sunglasses, gilded frame, torn-paper edge ]</div>
+</section>
+
+<section id="services" class="sec" style="margin-top:96px;background:#FCB608">
+<div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:48px"><h2 class="h" style="font-size:clamp(48px,8vw,120px)">What do you<br>need a hand with?</h2><span class="lb" style="color:#000">Fold 02 / Service finder</span></div>
+<div class="g" style="grid-template-columns:repeat(3,1fr)">
+<a href="about.html#brand" style="text-decoration:none;color:#000" class="card"><span class="lb">01</span><h3 class="h" style="font-size:40px">Find our voice</h3><p style="margin:0;font-size:18px">Brand strategy &amp; identity</p><span class="lb" style="color:#000">Explore →</span><div class="ph" style="height:140px">[ icon / image ]</div></a>
+<a href="about.html#social" style="text-decoration:none;color:#000" class="card"><span class="lb">02</span><h3 class="h" style="font-size:40px">Find our people</h3><p style="margin:0;font-size:18px">Social media &amp; community</p><span class="lb" style="color:#000">Explore →</span><div class="ph" style="height:140px">[ icon / image ]</div></a>
+<a href="about.html#performance" style="text-decoration:none;color:#000" class="card"><span class="lb">03</span><h3 class="h" style="font-size:40px">Get more orders</h3><p style="margin:0;font-size:18px">Performance marketing</p><span class="lb" style="color:#000">Explore →</span><div class="ph" style="height:140px">[ icon / image ]</div></a>
+</div>
+<p style="margin:40px 0 0"><a class="btn" href="about.html#services">All services</a></p>
+</section>
+
+<section id="work" class="sec" style="background:#fff">
+<div style="display:flex;justify-content:space-between;align-items:end;flex-wrap:wrap;gap:16px;margin-bottom:48px"><h2 class="h" style="font-size:clamp(48px,8vw,120px)">Amma kept<br>the receipts.</h2><span class="lb">Fold 03 / Results strip</span></div>
+<div class="g" style="grid-template-columns:repeat(3,1fr);gap:0;border:2px solid #000">
+<a href="#gkb" class="card" style="border:0;border-right:2px solid #000;text-decoration:none;color:#000;padding:40px 28px"><b class="h" style="font-size:clamp(36px,4.5vw,64px);color:#C41E24">₹25.65 crore</b><span class="lb">Attributed store sales · GKB Opticals</span></a>
+<a href="#era" class="card" style="border:0;border-right:2px solid #000;text-decoration:none;color:#000;padding:40px 28px"><b class="h" style="font-size:clamp(36px,4.5vw,64px);color:#C41E24">4.78×</b><span class="lb">Return on ad spend in 90 days · Era Stories</span></a>
+<a href="#sadhan" class="card" style="border:0;text-decoration:none;color:#000;padding:40px 28px"><b class="h" style="font-size:clamp(36px,4.5vw,64px);color:#C41E24">25 years</b><span class="lb">Sa-Dhan’s work in financial inclusion, in one book</span></a>
+</div>
+</section>
+
+<section id="about" class="sec">
+<div class="g" style="grid-template-columns:1fr 1fr;gap:56px;align-items:end;margin-bottom:56px">
+<div><div class="lb" style="margin-bottom:24px">Fold 04 / Founder spotlight</div><h2 class="h" style="font-size:clamp(40px,6vw,88px)">Know the<br>Amma Gang</h2></div>
+<p style="font-size:20px;line-height:1.6;margin:0;max-width:520px">Mohona Sarkar founded The Brand’s Amma. Around her table sit brand strategists, designers and the people who know where the ad money went.</p>
+</div>
+<div class="str g" style="grid-template-columns:repeat(4,1fr);gap:24px"><a class="bd" href="about.html" style="--r:-3deg;--d:0.0s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#FCB608">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Mohona Sarkar</b><span class="lb">Director</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Director</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a><a class="bd" href="about.html" style="--r:2deg;--d:0.35s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#F0F5FA">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Neeraj Malviya</b><span class="lb">Lead Brand Consultant</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Lead Brand Consultant</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a><a class="bd" href="about.html" style="--r:-2deg;--d:0.7s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#fff">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Sneha Kanaujia</b><span class="lb">Lead Visualizer</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Lead Visualizer</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a><a class="bd" href="about.html" style="--r:3deg;--d:1.0499999999999998s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#FCB608">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Ashish Tiwari</b><span class="lb">Lead Video &amp; Graphic Consultant</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Lead Video &amp; Graphic Consultant</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a></div>
+<details class="xp" style="max-width:none;margin-top:48px"><summary>Meet the full gang<span aria-hidden="true" class="pl">+</span></summary>
+<div style="padding-top:32px"><div class="str g" style="grid-template-columns:repeat(4,1fr);gap:24px"><a class="bd" href="about.html" style="--r:2deg;--d:1.4s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#F0F5FA">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Rajni Karmakar</b><span class="lb">Lead Performance Marketing Consultant</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Lead Performance Marketing Consultant</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a><a class="bd" href="about.html" style="--r:-3deg;--d:1.75s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#FCB608">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Dipti Rani</b><span class="lb">Lead SEO Consultant</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Lead SEO Consultant</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a><a class="bd" href="about.html" style="--r:3deg;--d:2.0999999999999996s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#fff">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Umesh Verma</b><span class="lb">Tech &amp; Web Consultant</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Tech &amp; Web Consultant</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a><a class="bd" href="about.html" style="--r:-2deg;--d:2.4499999999999997s"><div class="bi"><div class="fc"><div class="ph" style="flex:1;background:#F0F5FA">[ Portrait ]</div><b class="h" style="font-size:20px;margin-top:14px">Bidushi Manik Giri</b><span class="lb">Social Media &amp; Ads Consultant</span></div><div class="fc bk"><span class="lb" style="color:#000">Role</span><b class="h" style="font-size:20px">Social Media &amp; Ads Consultant</b><div class="ph" style="width:96px;height:96px;margin-top:auto;background:#fff">[ QR ]</div><span class="lb" style="color:#000">View profile →</span></div></div></a></div><div style="padding-top:32px"><a class="btn" style="background:#FCB608;color:#000" href="about.html">About us</a></div></div></details>
+</section>
+
+<footer id="brief" class="sec" style="background:#FCB608">
+<div class="g" style="grid-template-columns:1fr 1.2fr;gap:56px">
+<div><div class="lb" style="color:#000">Fold 05 / Enquiry form</div><h2 class="h" style="font-size:clamp(56px,10vw,150px);margin-top:24px">Okay,<br>your<br>turn.</h2></div>
+<div style="display:flex;flex-direction:column;gap:24px;align-self:end">
+<label class="lb" style="color:#000">Your name<input type="text" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:16px;font:16px Roboto,sans-serif;border:2px solid #000;background:#fff"></label>
+<label class="lb" style="color:#000">Work email<input type="email" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:16px;font:16px Roboto,sans-serif;border:2px solid #000;background:#fff"></label>
+<label class="lb" style="color:#000">Brand name<input type="text" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:16px;font:16px Roboto,sans-serif;border:2px solid #000;background:#fff"></label>
+<label class="lb" style="color:#000">What’s the one thing you want to change about your brand?<textarea rows="4" style="display:block;width:100%;box-sizing:border-box;margin-top:8px;padding:16px;font:16px Roboto,sans-serif;border:2px solid #000;background:#fff"></textarea></label>
+<div><button class="btn" type="button" style="border:0;cursor:pointer;font-size:16px">Send my brief</button></div>
+</div></div>
+<div style="margin-top:72px;border-top:2px solid #000;padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px" class="lb"><span style="color:#000">The Brand’s Amma © 2026</span><span style="color:#000;display:flex;gap:24px;flex-wrap:wrap"><a href="about.html" style="color:#000">About</a><a href="about.html#services" style="color:#000">Services</a><span>[ email ] · LinkedIn · Instagram</span></span></div>
+</footer>
+
+</div>
+<script src="assets/menu.js"></script>
+</body></html>

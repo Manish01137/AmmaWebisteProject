@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About — The Brand’s Amma</title>
+<link rel="icon" href="assets/tba-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.pg{timeline-scope:--f2;font-family:'Roboto',sans-serif;color:#000;background:#F0F5FA;max-width:1440px;margin:0 auto;position:relative;overflow-x:clip}
+.h{font-family:'Hammersmith One','Roboto',sans-serif;font-weight:400;margin:0;text-transform:uppercase;line-height:.95}
+.lb{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6E;font-weight:500}
+.rail{position:absolute;left:28px;top:0;bottom:0;width:2px;background:#000;z-index:6}
+.top{position:sticky;top:0;z-index:8;display:flex;align-items:center;gap:32px;padding:14px 56px 14px 72px;background:#F0F5FA;border-bottom:2px solid #000}
+.top img{height:44px;display:block}
+.top .logo{flex:none}
+.top .links{display:flex;gap:32px;align-items:center;margin-left:auto}
+.top .cta{white-space:nowrap}
+.top .cta:hover{background:#000}
+.top a{color:#000;text-decoration:none;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.top a:hover{color:#C41E24}
+.cta{background:#C41E24;color:#fff!important;padding:12px 22px;font-family:'Hammersmith One',sans-serif}
+.btn{display:inline-block;background:#000;color:#fff;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;padding:18px 32px;text-decoration:none;letter-spacing:.06em;transition:transform .3s,background .3s}
+.btn:hover{background:#C41E24;transform:translateY(-4px)}
+.pin{position:sticky;top:76px;height:0;z-index:4;display:flex;justify-content:center;pointer-events:none}
+.pin img{height:62vh;max-height:620px;transform:rotate(-26deg);filter:drop-shadow(16px 22px 20px rgba(0,0,0,.28))}
+.big{font-family:'Hammersmith One',sans-serif;text-transform:uppercase;color:#C41E24;font-size:clamp(56px,12vw,184px);line-height:.88;text-align:center;filter:url(#rough);position:relative;z-index:1;margin:0}
+.sc{padding:96px 56px 96px 88px;position:relative}
+.tri{display:grid;grid-template-columns:1fr 440px 1fr;gap:24px;align-items:start}
+.spec{border:2px solid #000;background:#F0F5FA}
+.spec>*{display:block;padding:20px 24px;border-bottom:2px solid #000;color:#000;text-decoration:none;transition:background .3s}
+.spec>*:last-child{border:0}
+a.spec>*:hover,.spec>a:hover{background:#FCB608}
+.bl{width:260px;min-height:236px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;gap:8px;padding:34px 30px;box-sizing:border-box;color:#fff;background:#C41E24;border-radius:58% 42% 61% 39%/45% 56% 44% 55%;transition:transform .45s cubic-bezier(.2,.7,.2,1)}
+.bl:hover{transform:scale(1.07) rotate(-4deg)}
+.bl.k{background:#000;border-radius:44% 56% 40% 60%/58% 42% 58% 42%}
+.bl.y{background:#FCB608;color:#000;border-radius:52% 48% 63% 37%/40% 60% 40% 60%}
+.bl .lb{color:inherit;opacity:.9}
+.lc,.rc{display:flex;flex-direction:column;gap:28px}
+.rc{align-items:flex-end}
+@keyframes tilt{to{transform:rotate(0)}}
+@keyframes inL{from{opacity:0;transform:translateX(-160px) rotate(-14deg)}to{opacity:1;transform:none}}
+@keyframes inR{from{opacity:0;transform:translateX(160px) rotate(14deg)}to{opacity:1;transform:none}}
+@keyframes up{from{opacity:0;transform:translateY(80px)}to{opacity:1;transform:none}}
+@keyframes drop{from{opacity:0;transform:translateY(-70px) scale(1.1)}to{opacity:1;transform:none}}
+.drop{animation:drop 1s cubic-bezier(.2,.7,.2,1) both}
+@supports(animation-timeline:view()){
+.pin img{animation:tilt linear both;animation-timeline:scroll(root);animation-range:0 75vh}
+.lc .bl{animation:inL linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+.rc .bl{animation:inR linear both;animation-timeline:view();animation-range:entry 0% cover 40%}
+.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 30%}
+.big.sc2{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 35%}
+}
+@keyframes fo{to{opacity:0}}
+@supports(animation-timeline:view()){.pin{animation:fo linear both;animation-timeline:--f2;animation-range:exit 0% exit 60%}}
+@media(max-width:900px){.tri{grid-template-columns:1fr}.pin{display:none}.sc{padding:64px 24px 64px 44px}.rc{align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+html{scroll-behavior:smooth}
+[id]{scroll-margin-top:96px}
+.top a[aria-current=page]{color:#C41E24}
+.spec>a:target{background:#FCB608}
+.foot a{color:#000;text-decoration:none}
+.foot a:hover{color:#C41E24}
+/* hamburger (mobile only) */
+.burger{display:none;flex:none;position:relative;width:44px;height:44px;border:2px solid #000;background:#fff;cursor:pointer;padding:0}
+.burger span,.burger span:before,.burger span:after{position:absolute;left:10px;width:20px;height:2px;background:#000;transition:transform .3s,top .3s,background .3s}
+.burger span{top:19px}
+.burger span:before,.burger span:after{content:"";left:0}
+.burger span:before{top:-6px}
+.burger span:after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
+
+@media(max-width:900px){
+.top{padding:10px 20px 10px 44px;gap:12px}
+.top .cta{padding:10px 14px;font-size:13px;margin-left:auto}
+.js .burger{display:block}
+.js .top .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:4px 20px 16px 44px;background:#F0F5FA;border-bottom:2px solid #000;box-shadow:0 12px 24px rgba(0,0,0,.12)}
+.js .top .links.open{display:flex}
+.top .links a{padding:16px 0;font-size:16px;border-bottom:1px solid rgba(0,0,0,.15)}
+.top .links a:last-child{border-bottom:0}
+html:not(.js) .top{flex-wrap:wrap}
+.sc{min-height:0!important}
+.big{font-size:11vw}
+.tri{margin-top:40px!important;gap:24px}
+.tri>div:empty{display:none}
+.tri p{font-size:18px!important}
+.spec b.h{font-size:18px!important}
+.spec>*{padding:16px 18px}
+.btn{padding:16px 24px}
+[id]{scroll-margin-top:76px}
+}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<div class="pg" data-canvas-width="1440" data-canvas-height="4300" data-document-role="page" data-label="About page">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" result="n"></feTurbulence><feDisplacementMap in="SourceGraphic" in2="n" scale="5"></feDisplacementMap></filter></svg>
+<div class="rail"></div>
+<header class="top">
+<a class="logo" href="index.html"><img src="assets/tba-logo.png" alt="The Brand’s Amma"></a>
+<nav class="links" id="menu" aria-label="Main"><a href="about.html" aria-current="page">About</a><a href="#services">Services</a><a href="index.html#work">Work</a></nav>
+<a class="cta" href="index.html#brief">Talk to Amma</a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
+</header>
+<div class="pin"><img src="assets/tba-logo.png" alt=""></div>
+<section class="sc" style="min-height:880px">
+<div class="lb" style="margin-bottom:32px">Fold 01 / Hero</div>
+<h1 class="big drop">Amma means<br>mother.</h1>
+<div class="tri" style="margin-top:72px"><div><h2 class="h rv" style="font-size:clamp(32px,3.6vw,52px)">That explains<br>the honesty.</h2></div><div></div><div class="rv"><p style="font-size:20px;line-height:1.6;margin:0">We’re the people you can bring a half-formed idea to. We’ll hear you out, ask why it matters and roll up our sleeves.</p></div></div>
+</section>
+<section class="sc" style="border-top:2px solid #000;view-timeline:--f2 block">
+<div class="lb" style="margin-bottom:32px">Fold 02 / How we work</div>
+<h2 class="big sc2">Here’s the<br>arrangement.</h2>
+<div class="tri" style="margin-top:80px;align-items:center"><div class="rv"><a class="btn" href="index.html#brief">Talk to Amma</a></div><div></div>
+<div class="spec rv"><div><b class="h" style="font-size:22px">You bring the business question.</b><p style="margin:10px 0 0">We listen before we prescribe.</p></div><div><b class="h" style="font-size:22px">We bring a point of view.</b><p style="margin:10px 0 0">You’ll hear what we think and why.</p></div><div><b class="h" style="font-size:22px">We stay for the work.</b><p style="margin:10px 0 0">We make it, track it and tell you what needs changing.</p></div></div></div>
+</section>
+<section class="sc" style="min-height:880px;border-top:2px solid #000">
+<div class="lb" style="margin-bottom:32px">Fold 03 / What are we trying to fix?</div>
+<h2 class="big sc2">What are we<br>trying to fix?</h2>
+<div class="tri" style="margin-top:72px"><div></div><div></div><div class="rv"><p style="font-size:20px;line-height:1.6;margin:0">A quiet checkout? A brand that’s outgrown its look? Start with the business question. We’ll help you pick the work.</p></div></div>
+</section>
+<section id="services" class="sc" style="border-top:2px solid #000">
+<div class="lb" style="margin-bottom:32px">Fold 04 / Service menu</div>
+<h2 class="big sc2">Choose your<br>starting point.</h2>
+<div class="tri" style="margin-top:80px;align-items:center"><div class="rv"><b class="h" style="font-size:clamp(64px,9vw,140px)">07</b><br><span class="lb">Starting points</span></div><div></div><div class="spec rv"><a id="brand" href="#brand"><b class="h" style="font-size:20px">Brand consulting &amp; identity</b><p style="margin:8px 0 0">Give the brand a point of view.</p></a><a id="content" href="#content"><b class="h" style="font-size:20px">Content &amp; creator marketing</b><p style="margin:8px 0 0">Find the story and the person to tell it.</p></a><a id="social" href="#social"><b class="h" style="font-size:20px">Social media &amp; community</b><p style="margin:8px 0 0">Give people a reason to come back.</p></a><a id="campaigns" href="#campaigns"><b class="h" style="font-size:20px">Integrated campaigns</b><p style="margin:8px 0 0">Carry one idea across channels.</p></a><a id="performance" href="#performance"><b class="h" style="font-size:20px">Performance marketing</b><p style="margin:8px 0 0">Put ad spend to work on sales and enquiries.</p></a><a id="films" href="#films"><b class="h" style="font-size:20px">Films &amp; audiovisual production</b><p style="margin:8px 0 0">Take a story from script to screen.</p></a><a id="web" href="#web"><b class="h" style="font-size:20px">Websites &amp; SEO</b><p style="margin:8px 0 0">Get found. Make the next click easy.</p></a></div></div>
+</section>
+<section class="sc" style="border-top:2px solid #000;background:#FCB608">
+<div class="lb" style="margin-bottom:32px;color:#000">Fold 05 / Ongoing support</div>
+<h2 class="big sc2" style="color:#C41E24">Need Amma on<br>the regular?</h2>
+<div class="tri" style="margin-top:80px;align-items:center"><div class="rv"><a class="btn" href="index.html#brief">Ask about the subscription</a></div><div></div><div class="rv"><p style="font-size:20px;line-height:1.6;margin:0">Our creative subscription brings social creatives, digital banners and consulting time with Amma into one plan.</p></div></div>
+</section>
+<footer class="sc" style="border-top:2px solid #000;padding-top:32px;padding-bottom:32px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px">
+<span class="lb" style="color:#000">The Brand’s Amma © 2026</span>
+<nav class="lb foot" aria-label="Footer" style="display:flex;gap:24px;flex-wrap:wrap"><a href="index.html">Home</a><a href="index.html#work">Work</a><a href="index.html#brief">Talk to Amma</a><span style="color:#000">[ email ] · LinkedIn · Instagram</span></nav>
+</footer>
+</div>
+<script src="assets/menu.js"></script>
+</body></html>
