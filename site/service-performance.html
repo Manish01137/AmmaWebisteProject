@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Performance marketing — The Brand’s Amma</title>
+<link rel="icon" href="assets/tba-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.pg{font-family:'Roboto',sans-serif;color:#000;background:#F0F5FA;max-width:1440px;margin:0 auto;position:relative;overflow-x:clip}
+.h{font-family:'Hammersmith One','Roboto',sans-serif;font-weight:400;margin:0;text-transform:uppercase;line-height:.95}
+.lb{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6E;font-weight:500}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 56px;background:#F0F5FA;border-bottom:2px solid #000;position:relative;z-index:5}
+.top img{height:44px}
+.top nav{display:flex;gap:32px;align-items:center}
+.top a{color:#000;text-decoration:none;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.top a:hover{color:#C41E24}
+.cta{background:#C41E24;color:#fff!important;padding:12px 22px;font-family:'Hammersmith One',sans-serif}
+.btn{display:inline-block;background:#000;color:#fff;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;padding:18px 32px;text-decoration:none;letter-spacing:.06em;border:2px solid #000;transition:transform .3s,background .3s,color .3s}
+.btn:hover{background:#C41E24;border-color:#C41E24;transform:translateY(-4px)}
+.btn.o{background:transparent;color:inherit;border-color:currentColor}
+.btn.o:hover{background:#FCB608;color:#000;border-color:#FCB608}
+.dots{height:26px;background-image:radial-gradient(#000 2px,transparent 2.5px);background-size:14px 14px;opacity:.85}
+.pls{background-image:linear-gradient(currentColor 2px,transparent 2px),linear-gradient(90deg,currentColor 2px,transparent 2px);background-size:26px 26px;opacity:.28}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes up{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) .15s both}
+@supports(animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
+@media(max-width:900px){.g2{grid-template-columns:1fr!important}.top,.sx{padding-left:24px!important;padding-right:24px!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.hero{background:#000;color:#fff;position:relative;padding:72px 56px 0;overflow:hidden}
+.hero .pls{position:absolute;right:0;top:0;width:44%;height:100%;color:#FCB608;animation:pan 14s linear infinite}
+@keyframes pan{to{background-position:26px 26px}}
+.hero .ring{position:absolute;right:9%;top:70px;width:340px;height:340px;border-radius:50%;background:#FCB608;display:flex;align-items:center;justify-content:center}
+.hero .ring img{width:66%}
+.wd{height:150px;background:#F0F5FA;clip-path:polygon(0 100%,100% 0,100% 100%);margin:56px -56px 0;animation:wip 1.4s cubic-bezier(.7,0,.2,1) both}
+@keyframes wip{from{clip-path:polygon(0 100%,100% 100%,100% 100%)}}
+.sx{padding:88px 56px}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.spec{border:2px solid #000;background:#fff}
+.spec>div{padding:22px 24px;border-bottom:2px solid #000;font-size:17px;line-height:1.55;transition:background .3s}
+.spec>div:last-child{border:0}
+.spec>div:hover{background:#FCB608}
+.gal{height:1700px;position:relative;view-timeline:--g block;background:#000}
+.st{position:sticky;top:0;height:760px;overflow:hidden;color:#fff}
+.ct{position:absolute;left:0;right:0;top:50%;transform:translateY(-50%);text-align:center;z-index:1;padding:0 20%}
+.tl{position:absolute;display:flex;align-items:flex-end;padding:10px;box-sizing:border-box;border-radius:16px;border:2px solid #fff;font-size:11px;letter-spacing:.12em;text-transform:uppercase;animation:drift var(--d) ease-in-out infinite}
+.xb{position:absolute;inset:0;background:#FCB608;color:#000;clip-path:inset(34% 40% 34% 40% round 16px);z-index:3;display:flex;align-items:center;justify-content:center}
+.xb img{height:62%}
+.xb .cp{position:absolute;left:40px;top:32px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;opacity:0}
+@keyframes grow{to{clip-path:inset(0 round 0)}}
+@keyframes out{to{opacity:0;transform:scale(1.5)}}
+@keyframes show{to{opacity:1}}
+@supports(animation-timeline:view()){
+.xb{animation:grow linear both;animation-timeline:--g;animation-range:cover 36% cover 66%}
+.xb .cp{animation:show linear both;animation-timeline:--g;animation-range:cover 58% cover 66%}
+.cl{animation:out linear both;animation-timeline:--g;animation-range:cover 34% cover 60%}}
+.cl{position:absolute;inset:0}
+.fin{background:#000;color:#fff;text-align:center;padding:96px 56px}
+@media(max-width:900px){.hero .ring{display:none}.sx{padding:56px 24px}.ct{padding:0 8%}}
+
+html{scroll-behavior:smooth}
+.top{gap:32px}
+.top img{display:block}
+.top .logo{flex:none}
+.top .links{margin-left:auto}
+.top .cta{white-space:nowrap}
+.top .cta:hover{background:#000}
+.top a[aria-current=page]{color:#C41E24}
+.mono input:focus-visible~.pgn{outline:3px solid #C41E24;outline-offset:6px}
+.ft{border-top:2px solid #000;padding:32px 56px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;background:#F0F5FA}
+.ft .lb{color:#000}
+.ft nav{display:flex;gap:12px 24px;flex-wrap:wrap}
+.ft a{color:#000;text-decoration:none}
+.ft a:hover{color:#C41E24}
+/* hamburger (mobile only) */
+.burger{display:none;flex:none;position:relative;width:44px;height:44px;border:2px solid #000;background:#fff;cursor:pointer;padding:0}
+.burger span,.burger span:before,.burger span:after{position:absolute;left:10px;width:20px;height:2px;background:#000;transition:transform .3s,top .3s,background .3s}
+.burger span{top:19px}
+.burger span:before,.burger span:after{content:"";left:0}
+.burger span:before{top:-6px}
+.burger span:after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
+
+@media(max-width:900px){
+.top{padding:10px 20px!important;gap:12px}
+.top .cta{padding:10px 14px;font-size:13px;margin-left:auto}
+.js .burger{display:block}
+.js .top .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:4px 20px 16px;background:#F0F5FA;border-bottom:2px solid #000;box-shadow:0 12px 24px rgba(0,0,0,.12)}
+.js .top .links.open{display:flex}
+.top .links a{padding:16px 0;font-size:16px;border-bottom:1px solid rgba(0,0,0,.15)}
+.top .links a:last-child{border-bottom:0}
+html:not(.js) .top{flex-wrap:wrap}
+.sx{padding-top:56px!important;padding-bottom:56px!important}
+.hero{padding:48px 24px 0}
+.wd{height:80px;margin:40px -24px 0}
+.hero p,.sx p{font-size:18px!important}
+.g2,.col{gap:32px}
+.sx h1,.sx h2,.hero h1{overflow-wrap:break-word}
+.mono{min-height:760px}
+.mono .pn{clip-path:polygon(0 0,100% 0,100% 60%,0 72%)!important}
+.si .tx{top:56px!important;left:24px!important;width:auto!important;right:24px}
+.si .tx .h{font-size:34px!important}
+.si .ill{right:50%;margin-right:-100px;bottom:72px}
+.pgn{left:0;right:0;margin:0;justify-content:center;gap:16px;bottom:24px}
+.pgn label{width:20px;height:20px}
+.gal{height:1300px}
+.st{height:600px}
+.tl{width:88px!important;height:88px!important;font-size:8px;padding:6px;border-radius:10px}
+.xb img{height:auto;width:62%}
+.xb .cp{left:24px;right:24px}
+.fin{padding:64px 24px}
+.fin .btn{margin:0 4px 12px!important}
+.btn{padding:16px 24px}
+.ft{padding:28px 24px}
+}
+.hero .ring picture{width:82%;display:block}.hero .ring img{width:100%;height:auto;display:block}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/footer.css?v=4">
+<link rel="stylesheet" href="assets/premium.css?v=4">
+</head>
+<body id="top">
+<div class="pg">
+<header class="top">
+<a class="logo" href="index.html"><img src="assets/tba-logo.png" alt="The Brand’s Amma"></a>
+<nav class="links" id="menu" aria-label="Main"><a href="about.html"><span class="rl"><i data-t="About">About</i></span></a><div class="dd"><a class="dd-t" href="services.html"><span class="rl"><i data-t="Services">Services</i></span></a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="mega" aria-label="Show all services"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mega" id="mega"><div class="mg-in"><div class="mg-f"><span class="mg-k">What we do</span><p class="mg-h">Seven ways in.</p><p class="mg-p">Pick the problem you want solved. Every service connects to the next.</p><a class="mg-all" href="services.html">All services <span aria-hidden="true">→</span></a></div><div class="mg-g"><a class="mg-i" href="service-brand.html" style="--i:0"><span class="mg-ic"><img src="assets/img/icon-brand-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">01</span><span class="mg-t">Brand consulting &amp; identity</span><span class="mg-s">Give the brand a point of view.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-content.html" style="--i:1"><span class="mg-ic"><img src="assets/img/icon-content-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">02</span><span class="mg-t">Content &amp; creator marketing</span><span class="mg-s">Find the story and the person to tell it.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-social.html" style="--i:2"><span class="mg-ic"><img src="assets/img/icon-social-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">03</span><span class="mg-t">Social media &amp; community</span><span class="mg-s">Give people a reason to come back.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-campaigns.html" style="--i:3"><span class="mg-ic"><img src="assets/img/icon-campaigns-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">04</span><span class="mg-t">Integrated marketing campaigns</span><span class="mg-s">Carry one idea across channels.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-performance.html" style="--i:4" aria-current="page"><span class="mg-ic"><img src="assets/img/icon-performance-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">05</span><span class="mg-t">Performance marketing</span><span class="mg-s">Put ad spend to work on sales and enquiries.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-films.html" style="--i:5"><span class="mg-ic"><img src="assets/img/icon-films-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">06</span><span class="mg-t">Films &amp; audiovisual production</span><span class="mg-s">Take a story from script to screen.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-web.html" style="--i:6"><span class="mg-ic"><img src="assets/img/icon-web-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">07</span><span class="mg-t">Websites &amp; SEO</span><span class="mg-s">Get found. Make the next click easy.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i mg-x" href="index.html#brief" style="--i:7"><span class="mg-n">Not sure where to start?</span><span class="mg-t">Talk to Amma</span><span class="mg-s">Tell us the problem. We’ll point you to the right door.</span><span class="mg-ar" aria-hidden="true">→</span></a></div></div></div></div><a href="index.html#work"><span class="rl"><i data-t="Work">Work</i></span></a></nav>
+<a class="cta" href="index.html#brief">Talk to Amma<span class="ar" aria-hidden="true">→</span></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
+</header>
+<section class="hero"><div class="pls"></div><div class="ring"><picture><source type="image/webp" srcset="assets/img/icon-performance-360.webp 360w, assets/img/icon-performance-720.webp 720w" sizes="340px"><img src="assets/img/icon-performance-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div><div class="lb" style="color:#FCB608;position:relative">Service / Performance marketing</div><h1 class="h rise" style="font-size:clamp(40px,6.2vw,96px);margin:24px 0 28px;max-width:960px;position:relative">What did that click do for the business?</h1><p style="font-size:20px;line-height:1.6;max-width:600px;margin:0;position:relative">If you sell jewellery online, a purchase gives us an answer. If you sell glasses across a hundred stores, a customer might message you, look up the nearest branch and buy there. The media plan has to account for how you actually sell.</p><div class="wd"></div></section>
+<section class="sx"><div class="g2"><div class="rv"><div class="dots" style="margin-bottom:28px;max-width:220px"></div><h2 class="h" style="font-size:clamp(32px,3.8vw,56px);margin-bottom:24px">Give the budget a job</h2><p style="font-size:19px;line-height:1.65;margin:0">We agree on the action that matters and check what can be measured. If customers are getting lost on the way to checkout, that gets our attention before the budget goes up. We use AI-assisted audience and bidding tools where they help. Our team decides what to test, which creative to change and when there’s a case for spending more.</p></div><div class="rv"><div class="lb" style="margin-bottom:14px">What we run</div><div class="spec"><div>Google and Meta campaigns for e-commerce, lead generation, WhatsApp enquiries and local discovery.</div><div>Audience segmentation, creative testing and retargeting based on the buying journey.</div><div>Reporting on purchases, cost per acquisition, return on ad spend and attributed store sales where the data supports it.</div></div></div></div></section>
+<section class="sx" style="background:#FCB608;border-top:2px solid #000;border-bottom:2px solid #000"><div class="g2"><div class="rv"><div class="lb" style="color:#000">A summer of online-to-offline sales with GKB Opticals</div><h2 class="h" style="font-size:clamp(32px,4vw,64px);margin-top:16px">A summer of online-to-offline sales with GKB Opticals</h2></div><div class="rv"><p style="font-size:21px;line-height:1.6;margin:0 0 32px">Over the summer, the job for GKB Opticals was to turn online attention into footfall and sales in its stores. We ran paid campaigns to bring interested shoppers from the screen to the shop, then followed what happened next. The work drove ₹25.65 crore in attributed store sales.</p><a class="btn" href="index.html#brief" style="margin-right:16px">Discuss paid growth</a><a class="btn o" href="index.html#work" style="margin-right:16px">Read the GKB Opticals case study</a></div></div></section>
+<section class="gal"><div class="st"><div class="cl"><div class="ct"><div class="lb" style="color:#FCB608">Artwork &amp; social posts</div><div class="h" style="font-size:clamp(36px,5vw,76px);margin-top:16px">GKB Opticals</div></div><div class="tl ph-t" style="left:6%;top:10%;width:190px;height:130px;transform:rotate(-6deg);background:#FCB608;color:#000;--d:5s;animation-delay:-0.0s;background-image:url(assets/img/about-fix-720.webp)"><span>Social post</span></div><div class="tl" style="left:24%;top:6%;width:150px;height:200px;transform:rotate(5deg);background:#C41E24;color:#fff;--d:6s;animation-delay:-0.6s"><span>Artwork</span></div><div class="tl ph-t" style="left:70%;top:8%;width:200px;height:140px;transform:rotate(6deg);background:#F0F5FA;color:#000;--d:7s;animation-delay:-1.2s;background-image:url(assets/img/home-card-3-600.webp)"><span>Reel</span></div><div class="tl" style="left:84%;top:26%;width:150px;height:190px;transform:rotate(-5deg);background:#B5820B;color:#fff;--d:5s;animation-delay:-1.8s"><span>Carousel</span></div><div class="tl ph-t" style="left:4%;top:40%;width:170px;height:220px;transform:rotate(4deg);background:#F0F5FA;color:#000;--d:6.5s;animation-delay:-2.4s;background-image:url(assets/img/about-process-720.webp)"><span>Story</span></div><div class="tl" style="left:16%;top:68%;width:200px;height:130px;transform:rotate(-4deg);background:#000;color:#fff;--d:5.5s;animation-delay:-3.0s"><span>Poster</span></div><div class="tl ph-t" style="left:40%;top:76%;width:150px;height:150px;transform:rotate(6deg);background:#FCB608;color:#000;--d:7s;animation-delay:-3.6s;background-image:url(assets/img/home-hero-1440.webp)"><span>Banner</span></div><div class="tl" style="left:62%;top:70%;width:200px;height:140px;transform:rotate(-6deg);background:#C41E24;color:#fff;--d:6s;animation-delay:-4.2s"><span>Post</span></div><div class="tl ph-t" style="left:82%;top:62%;width:160px;height:200px;transform:rotate(5deg);background:#FCB608;color:#000;--d:5s;animation-delay:-4.8s;background-image:url(assets/img/about-bring-720.webp)"><span>Artwork</span></div><div class="tl" style="left:47%;top:3%;width:150px;height:110px;transform:rotate(-4deg);background:#000;color:#fff;--d:6s;animation-delay:-5.4s"><span>Reel</span></div><div class="tl ph-t" style="left:2%;top:22%;width:120px;height:120px;transform:rotate(8deg);background:#B5820B;color:#fff;--d:7s;animation-delay:-6.0s;background-image:url(assets/img/home-card-1-600.webp)"><span>Post</span></div><div class="tl" style="left:90%;top:4%;width:120px;height:120px;transform:rotate(-8deg);background:#F0F5FA;color:#000;--d:6s;animation-delay:-6.6s"><span>Story</span></div></div><div class="xb"><div class="cp">Performance marketing · The Brand’s Amma</div><picture class="xph"><source type="image/webp" srcset="assets/img/home-card-3-600.webp 600w, assets/img/home-card-3-1200.webp 1200w" sizes="100vw"><img src="assets/img/home-card-3-1200.jpg" alt="Performance marketing — The Brand’s Amma" loading="lazy" decoding="async"></picture></div></div></section>
+<section class="fin"><div class="lb" style="color:#FCB608">Next</div><h2 class="h" style="font-size:clamp(40px,6vw,92px);color:#C41E24;margin:20px 0 40px">Discuss paid growth</h2><a class="btn" style="background:#FCB608;color:#000;border-color:#FCB608" href="index.html#brief">Talk to Amma</a> <a class="btn o" style="margin-left:16px" href="services.html">All services</a></section>
+<footer class="sf" aria-label="Site footer">
+<div class="sf-bar" aria-hidden="true"><div class="sf-mq"><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span></div></div>
+<div class="sf-in">
+<div class="sf-top">
+<div class="sf-brand"><a href="index.html" class="sf-logo" aria-label="The Brand’s Amma home"><img src="assets/tba-logo.png" alt="" width="60" height="64"></a>
+<p class="sf-name">The Brand’s Amma</p><p class="sf-tag">Brand thinking, brand building.<br>Not your average agency.</p><p class="sf-loc">India · Europe · Kenya</p></div>
+<div class="sf-cta"><p class="sf-big">Got a brief?<br>Bring it to Amma.</p><a class="sf-btn" href="index.html#brief">Talk to Amma<span class="ar" aria-hidden="true">→</span></a></div>
+</div>
+<div class="sf-cols">
+<nav aria-label="Explore"><p class="sf-h">Explore</p><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="index.html#work">Work</a><a href="index.html#brief">Contact</a></nav>
+<nav aria-label="Services"><p class="sf-h">Services</p><a href="service-brand.html">Brand consulting &amp; identity</a><a href="service-content.html">Content &amp; creator marketing</a><a href="service-social.html">Social media &amp; community</a><a href="service-campaigns.html">Integrated marketing campaigns</a><a href="service-performance.html">Performance marketing</a><a href="service-films.html">Films &amp; audiovisual production</a><a href="service-web.html">Websites &amp; SEO</a></nav>
+<div><p class="sf-h">Say hello</p><a href="index.html#brief">Send us your brief</a><a href="#" class="sf-todo">LinkedIn</a><a href="#" class="sf-todo">Instagram</a><span class="sf-muted">[ email coming soon ]</span></div>
+</div>
+<div class="sf-bot"><span>© 2026 The Brand’s Amma. All rights reserved.</span><a href="#top" class="sf-up">Back to top <span>↑</span></a></div>
+</div>
+</footer>
+</div>
+<script src="assets/menu.js?v=4"></script>
+<script src="assets/premium.js?v=4"></script>
+</body></html>

@@ -1,0 +1,5 @@
+.DS_Store
+**/.DS_Store
+# private documents — keep out of the repo
+Invoice-*.pdf
+TBA-Design-Brief.pdf
