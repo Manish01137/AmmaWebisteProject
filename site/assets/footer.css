@@ -1,0 +1,26 @@
+.sf{background:#000;color:#fff;font-family:Roboto,sans-serif;position:relative;z-index:7}
+.sf-bar{height:14px;background:#FCB608}
+.sf-in{padding:72px 56px 28px}
+.sf a{color:#fff;text-decoration:none}
+.sf-top{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap;padding-bottom:48px;border-bottom:2px solid #333}
+.sf-logo{display:inline-flex;width:104px;height:104px;border-radius:50%;background:#FCB608;align-items:center;justify-content:center;transition:transform .35s}
+.sf-logo:hover{transform:rotate(-8deg) scale(1.05)}
+.sf-logo img{height:64px;width:auto}
+.sf-name{font-family:'Hammersmith One',sans-serif;text-transform:uppercase;font-size:28px;margin:20px 0 8px}
+.sf-tag{margin:0;color:#ccc;line-height:1.5}
+.sf-loc{margin:14px 0 0;font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:#FCB608;font-weight:500}
+.sf-cta{text-align:right}
+.sf-big{font-family:'Hammersmith One',sans-serif;text-transform:uppercase;font-size:clamp(44px,6vw,88px);line-height:.92;margin:0 0 24px;color:#fff}
+.sf-btn{display:inline-block;background:#C41E24;color:#fff!important;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;letter-spacing:.06em;padding:18px 32px;transition:background .3s,transform .3s,color .3s}
+.sf-btn:hover{background:#FCB608;color:#000!important;transform:translateY(-4px)}
+.sf-cols{display:grid;grid-template-columns:1fr 1.4fr 1fr;gap:40px;padding:48px 0}
+.sf-cols nav,.sf-cols>div{display:flex;flex-direction:column;gap:12px}
+.sf-h{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:#FCB608;font-weight:500;margin:0 0 6px}
+.sf-cols a{font-size:15px;width:fit-content;border-bottom:2px solid transparent;transition:color .25s,border-color .25s}
+.sf-cols a:hover{color:#FCB608;border-color:#C41E24}
+.sf-muted{color:#888;font-size:14px}
+.sf-bot{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;border-top:2px solid #333;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#aaa}
+.sf-up:hover{color:#FCB608}
+.sf a:focus-visible{outline:3px solid #FCB608;outline-offset:3px}
+@media(max-width:900px){.sf-in{padding:56px 24px 24px}.sf-top{flex-direction:column;align-items:flex-start}.sf-cta{text-align:left}.sf-cols{grid-template-columns:1fr 1fr;gap:32px}.sf-cols>nav:nth-child(2){grid-column:1/-1;order:3}}
+@media(max-width:420px){.sf-cols{grid-template-columns:1fr}}

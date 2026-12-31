@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Services — The Brand’s Amma</title>
+<link rel="icon" href="assets/tba-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hammersmith+One&family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+.pg{font-family:'Roboto',sans-serif;color:#000;background:#F0F5FA;max-width:1440px;margin:0 auto;position:relative;overflow-x:clip}
+.h{font-family:'Hammersmith One','Roboto',sans-serif;font-weight:400;margin:0;text-transform:uppercase;line-height:.95}
+.lb{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#6E6E6E;font-weight:500}
+.top{display:flex;justify-content:space-between;align-items:center;padding:14px 56px;background:#F0F5FA;border-bottom:2px solid #000;position:relative;z-index:5}
+.top img{height:44px}
+.top nav{display:flex;gap:32px;align-items:center}
+.top a{color:#000;text-decoration:none;font-size:14px;text-transform:uppercase;letter-spacing:.1em}
+.top a:hover{color:#C41E24}
+.cta{background:#C41E24;color:#fff!important;padding:12px 22px;font-family:'Hammersmith One',sans-serif}
+.btn{display:inline-block;background:#000;color:#fff;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;padding:18px 32px;text-decoration:none;letter-spacing:.06em;border:2px solid #000;transition:transform .3s,background .3s,color .3s}
+.btn:hover{background:#C41E24;border-color:#C41E24;transform:translateY(-4px)}
+.btn.o{background:transparent;color:inherit;border-color:currentColor}
+.btn.o:hover{background:#FCB608;color:#000;border-color:#FCB608}
+.dots{height:26px;background-image:radial-gradient(#000 2px,transparent 2.5px);background-size:14px 14px;opacity:.85}
+.pls{background-image:linear-gradient(currentColor 2px,transparent 2px),linear-gradient(90deg,currentColor 2px,transparent 2px);background-size:26px 26px;opacity:.28}
+@keyframes rise{from{opacity:0;transform:translateY(60px)}to{opacity:1;transform:none}}
+@keyframes drift{0%,100%{translate:0 0}50%{translate:0 -14px}}
+@keyframes up{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:none}}
+.rise{animation:rise 1s cubic-bezier(.2,.7,.2,1) .15s both}
+@supports(animation-timeline:view()){.rv{animation:up linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
+@media(max-width:900px){.g2{grid-template-columns:1fr!important}.top,.sx{padding-left:24px!important;padding-right:24px!important}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+.sx{padding:80px 56px}
+.col{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.sl{margin-top:32px;border-top:2px solid #000}
+.sl a{display:flex;gap:16px;align-items:baseline;padding:14px 12px;border-bottom:2px solid #000;color:#000;text-decoration:none;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;font-size:17px;animation:hl 28.0s linear infinite both}
+.sl a:hover{background:#FCB608}
+.sl a span{font-family:Roboto,sans-serif;font-size:12px;color:#6E6E6E;letter-spacing:.1em}
+@keyframes hl{0%,13.29%{background:#FCB608}14.29%,100%{background:transparent}}
+.stg{position:relative;aspect-ratio:4/5;max-height:700px;width:100%;overflow:hidden;border:2px solid #000}
+.sd{position:absolute;inset:0;opacity:0;animation:cy 28.0s linear infinite both;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;padding:0 0 28px}
+@keyframes cy{0%{opacity:0;transform:scale(1.06)}2%,12.29%{opacity:1;transform:none}14.29%,100%{opacity:0;transform:scale(.96)}}
+.sd>svg{position:absolute;left:50%;top:6%;width:80%;margin-left:-40%;overflow:visible}
+.cut{position:absolute;left:14%;right:14%;top:22%;bottom:22%}
+.cut .a{position:absolute;right:-6%;top:-12%;height:58%;filter:drop-shadow(10px 14px 14px rgba(0,0,0,.3))}
+.cut .t{position:absolute;left:-8%;bottom:6%;width:62%;height:26%;background:#F0F5FA;clip-path:polygon(0 12%,8% 0,22% 10%,38% 2%,55% 12%,72% 0,88% 10%,100% 3%,100% 90%,86% 100%,70% 90%,50% 100%,30% 92%,12% 100%,0 88%);display:flex;align-items:center;justify-content:center;color:#000;font-size:11px;letter-spacing:.12em;text-transform:uppercase}
+.cut .p{position:absolute;left:-6%;top:18%;width:68%;height:auto;overflow:visible;animation:drift 5s ease-in-out infinite}
+.cut .b{position:absolute;left:4%;top:12%;width:46%;height:16px;background:#FCB608;transform:rotate(-4deg)}
+.cap{position:relative;z-index:2;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;text-align:center;padding:0 24px}
+.mono{position:relative;background:#000;color:#fff;overflow:hidden;min-height:780px}
+.mono input{position:absolute;opacity:0;pointer-events:none}
+.pn{position:absolute;inset:0;background:#F0F5FA;clip-path:polygon(0 0,100% 0,100% 34%,52% 56%,44% 100%,0 100%);transition:clip-path 1s cubic-bezier(.7,0,.2,1)}
+.mono #s2:checked~.pn,.mono #s4:checked~.pn,.mono #s6:checked~.pn{clip-path:polygon(0 0,100% 0,100% 52%,38% 70%,56% 100%,0 100%)}
+.slds{position:absolute;inset:0}
+.si{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .6s,visibility .6s}
+.si .tx{position:absolute;left:88px;top:150px;width:44%;color:#000;transform:translateY(40px);transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.si .ill{position:absolute;right:9%;bottom:9%;width:340px;height:340px;border-radius:50%;background:#FCB608;display:flex;align-items:center;justify-content:center;transform:scale(.7) rotate(-20deg);transition:transform .9s cubic-bezier(.2,.7,.2,1)}
+.si .ill img{width:70%}
+.si .nm{position:absolute;right:12%;top:96px;font-family:'Hammersmith One',sans-serif;font-size:64px;color:#000}
+.mono #s1:checked~.slds .i1,.mono #s2:checked~.slds .i2,.mono #s3:checked~.slds .i3,.mono #s4:checked~.slds .i4,.mono #s5:checked~.slds .i5,.mono #s6:checked~.slds .i6,.mono #s7:checked~.slds .i7{opacity:1;visibility:visible}
+.mono #s1:checked~.slds .i1 .tx,.mono #s2:checked~.slds .i2 .tx,.mono #s3:checked~.slds .i3 .tx,.mono #s4:checked~.slds .i4 .tx,.mono #s5:checked~.slds .i5 .tx,.mono #s6:checked~.slds .i6 .tx,.mono #s7:checked~.slds .i7 .tx{transform:none}
+.mono #s1:checked~.slds .i1 .ill,.mono #s2:checked~.slds .i2 .ill,.mono #s3:checked~.slds .i3 .ill,.mono #s4:checked~.slds .i4 .ill,.mono #s5:checked~.slds .i5 .ill,.mono #s6:checked~.slds .i6 .ill,.mono #s7:checked~.slds .i7 .ill{transform:none}
+.pgn{position:absolute;left:50%;bottom:28px;margin-left:-70px;display:flex;gap:14px;z-index:4}
+.pgn label{width:14px;height:14px;border-radius:50%;border:2px solid #FCB608;cursor:pointer;transition:background .3s}
+.pgn label:hover{background:#C41E24}
+.mono #s1:checked~.pgn .p1,.mono #s2:checked~.pgn .p2,.mono #s3:checked~.pgn .p3,.mono #s4:checked~.pgn .p4,.mono #s5:checked~.pgn .p5,.mono #s6:checked~.pgn .p6,.mono #s7:checked~.pgn .p7{background:#FCB608}
+.nx{font-family:'Hammersmith One',sans-serif;font-size:44px;cursor:pointer;color:#000;position:absolute;right:calc(9% + 140px);top:98px;transition:transform .3s}
+.nx:hover{transform:translateX(10px);color:#C41E24}
+.rd{display:inline-block;margin-top:20px;color:#000;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;text-decoration:none;border-bottom:3px solid #C41E24}
+@media(max-width:900px){.col{grid-template-columns:1fr}.si .tx{left:24px;width:80%;top:120px}.si .ill{width:200px;height:200px}.si .nm,.nx{display:none}}
+
+html{scroll-behavior:smooth}
+.top{gap:32px}
+.top img{display:block}
+.top .logo{flex:none}
+.top .links{margin-left:auto}
+.top .cta{white-space:nowrap}
+.top .cta:hover{background:#000}
+.top a[aria-current=page]{color:#C41E24}
+.mono input:focus-visible~.pgn{outline:3px solid #C41E24;outline-offset:6px}
+.ft{border-top:2px solid #000;padding:32px 56px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;background:#F0F5FA}
+.ft .lb{color:#000}
+.ft nav{display:flex;gap:12px 24px;flex-wrap:wrap}
+.ft a{color:#000;text-decoration:none}
+.ft a:hover{color:#C41E24}
+/* hamburger (mobile only) */
+.burger{display:none;flex:none;position:relative;width:44px;height:44px;border:2px solid #000;background:#fff;cursor:pointer;padding:0}
+.burger span,.burger span:before,.burger span:after{position:absolute;left:10px;width:20px;height:2px;background:#000;transition:transform .3s,top .3s,background .3s}
+.burger span{top:19px}
+.burger span:before,.burger span:after{content:"";left:0}
+.burger span:before{top:-6px}
+.burger span:after{top:6px}
+.burger[aria-expanded=true] span{background:transparent}
+.burger[aria-expanded=true] span:before{top:0;transform:rotate(45deg)}
+.burger[aria-expanded=true] span:after{top:0;transform:rotate(-45deg)}
+
+@media(max-width:900px){
+.top{padding:10px 20px!important;gap:12px}
+.top .cta{padding:10px 14px;font-size:13px;margin-left:auto}
+.js .burger{display:block}
+.js .top .links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:0;margin:0;padding:4px 20px 16px;background:#F0F5FA;border-bottom:2px solid #000;box-shadow:0 12px 24px rgba(0,0,0,.12)}
+.js .top .links.open{display:flex}
+.top .links a{padding:16px 0;font-size:16px;border-bottom:1px solid rgba(0,0,0,.15)}
+.top .links a:last-child{border-bottom:0}
+html:not(.js) .top{flex-wrap:wrap}
+.sx{padding-top:56px!important;padding-bottom:56px!important}
+.hero{padding:48px 24px 0}
+.wd{height:80px;margin:40px -24px 0}
+.hero p,.sx p{font-size:18px!important}
+.g2,.col{gap:32px}
+.sx h1,.sx h2,.hero h1{overflow-wrap:break-word}
+.mono{min-height:760px}
+.mono .pn{clip-path:polygon(0 0,100% 0,100% 60%,0 72%)!important}
+.si .tx{top:56px!important;left:24px!important;width:auto!important;right:24px}
+.si .tx .h{font-size:34px!important}
+.si .ill{right:50%;margin-right:-100px;bottom:72px}
+.pgn{left:0;right:0;margin:0;justify-content:center;gap:16px;bottom:24px}
+.pgn label{width:20px;height:20px}
+.gal{height:1300px}
+.st{height:600px}
+.tl{width:88px!important;height:88px!important;font-size:8px;padding:6px;border-radius:10px}
+.xb img{height:auto;width:62%}
+.xb .cp{left:24px;right:24px}
+.fin{padding:64px 24px}
+.fin .btn{margin:0 4px 12px!important}
+.btn{padding:16px 24px}
+.ft{padding:28px 24px}
+}
+.si .ill picture{width:78%;display:block}.si .ill img{width:100%;height:auto;display:block}
+.rm-wrap{position:relative;border:2px solid #000;line-height:0}
+.rm-wrap picture img{width:100%;height:auto;display:block}
+.pin-l{position:absolute;transform:translate(0,-50%);display:flex;align-items:center;gap:8px;line-height:1.1;text-decoration:none;color:#000;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;font-size:clamp(11px,1.15vw,17px)}
+.pin-l .n{flex:none;width:30px;height:30px;border-radius:50%;background:#000;color:#FCB608;display:flex;align-items:center;justify-content:center;font-size:12px}
+.pin-l .t{background:#fff;border:2px solid #000;padding:6px 10px;max-width:16ch;transition:background .25s}
+.pin-l:hover .t,.pin-l:focus-visible .t{background:#FCB608}
+.pin-l.l{flex-direction:row-reverse;transform:translate(-100%,-50%);margin-left:-26px}
+.pin-l.r{margin-left:30px}
+.pin-l.b{flex-direction:column;transform:translate(-50%,0);margin-top:34px}
+.rm-list{display:none;list-style:none;margin:20px 0 0;padding:0;border-top:2px solid #000}
+.rm-list a{display:flex;gap:14px;padding:14px 4px;border-bottom:2px solid #000;color:#000;text-decoration:none;font-family:'Hammersmith One',sans-serif;text-transform:uppercase;font-size:16px}
+.rm-list span{font-family:Roboto,sans-serif;font-size:12px;color:#6E6E6E;letter-spacing:.1em;padding-top:3px}
+@media(max-width:900px){.pin-l .t{display:none}.pin-l{margin:0!important;transform:translate(-50%,-50%)!important}.pin-l .n{width:24px;height:24px;font-size:10px}.rm-list{display:block}}
+@media(prefers-reduced-motion:reduce){.stg .sd:first-child{opacity:1!important}.sl a:first-child{background:#FCB608}}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+<link rel="stylesheet" href="assets/footer.css?v=4">
+<link rel="stylesheet" href="assets/premium.css?v=4">
+</head>
+<body id="top">
+<div class="pg">
+<header class="top">
+<a class="logo" href="index.html"><img src="assets/tba-logo.png" alt="The Brand’s Amma"></a>
+<nav class="links" id="menu" aria-label="Main"><a href="about.html"><span class="rl"><i data-t="About">About</i></span></a><div class="dd"><a class="dd-t" href="services.html" aria-current="page"><span class="rl"><i data-t="Services">Services</i></span></a><button class="dd-btn" type="button" aria-expanded="false" aria-controls="mega" aria-label="Show all services"><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4l4 4 4-4" fill="none" stroke="currentColor" stroke-width="2"/></svg></button><div class="mega" id="mega"><div class="mg-in"><div class="mg-f"><span class="mg-k">What we do</span><p class="mg-h">Seven ways in.</p><p class="mg-p">Pick the problem you want solved. Every service connects to the next.</p><a class="mg-all" href="services.html">All services <span aria-hidden="true">→</span></a></div><div class="mg-g"><a class="mg-i" href="service-brand.html" style="--i:0"><span class="mg-ic"><img src="assets/img/icon-brand-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">01</span><span class="mg-t">Brand consulting &amp; identity</span><span class="mg-s">Give the brand a point of view.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-content.html" style="--i:1"><span class="mg-ic"><img src="assets/img/icon-content-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">02</span><span class="mg-t">Content &amp; creator marketing</span><span class="mg-s">Find the story and the person to tell it.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-social.html" style="--i:2"><span class="mg-ic"><img src="assets/img/icon-social-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">03</span><span class="mg-t">Social media &amp; community</span><span class="mg-s">Give people a reason to come back.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-campaigns.html" style="--i:3"><span class="mg-ic"><img src="assets/img/icon-campaigns-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">04</span><span class="mg-t">Integrated marketing campaigns</span><span class="mg-s">Carry one idea across channels.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-performance.html" style="--i:4"><span class="mg-ic"><img src="assets/img/icon-performance-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">05</span><span class="mg-t">Performance marketing</span><span class="mg-s">Put ad spend to work on sales and enquiries.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-films.html" style="--i:5"><span class="mg-ic"><img src="assets/img/icon-films-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">06</span><span class="mg-t">Films &amp; audiovisual production</span><span class="mg-s">Take a story from script to screen.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i" href="service-web.html" style="--i:6"><span class="mg-ic"><img src="assets/img/icon-web-360.webp" alt="" width="360" height="360" loading="lazy" decoding="async"></span><span class="mg-n">07</span><span class="mg-t">Websites &amp; SEO</span><span class="mg-s">Get found. Make the next click easy.</span><span class="mg-ar" aria-hidden="true">↗</span></a><a class="mg-i mg-x" href="index.html#brief" style="--i:7"><span class="mg-n">Not sure where to start?</span><span class="mg-t">Talk to Amma</span><span class="mg-s">Tell us the problem. We’ll point you to the right door.</span><span class="mg-ar" aria-hidden="true">→</span></a></div></div></div></div><a href="index.html#work"><span class="rl"><i data-t="Work">Work</i></span></a></nav>
+<a class="cta" href="index.html#brief">Talk to Amma<span class="ar" aria-hidden="true">→</span></a>
+<button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Open menu"><span></span></button>
+</header>
+<section class="sx"><div class="col"><div><div class="lb">Services</div><h1 class="h rise" style="font-size:clamp(44px,6.5vw,104px);margin:20px 0 24px">What are you trying to change?</h1><p style="font-size:19px;line-height:1.6;margin:0;max-width:560px">You might need a name, a better way to sell online or a fresh reason for people to walk through the door. Start there. We’ll help you choose the work that earns its place.</p><div class="sl"><a href="service-brand.html" style="animation-delay:0.0s"><span>01</span>Brand consulting &amp; identity</a><a href="service-content.html" style="animation-delay:-24.0s"><span>02</span>Content &amp; creator marketing</a><a href="service-social.html" style="animation-delay:-20.0s"><span>03</span>Social media &amp; community</a><a href="service-campaigns.html" style="animation-delay:-16.0s"><span>04</span>Integrated marketing campaigns</a><a href="service-performance.html" style="animation-delay:-12.0s"><span>05</span>Performance marketing</a><a href="service-films.html" style="animation-delay:-8.0s"><span>06</span>Films &amp; audiovisual production</a><a href="service-web.html" style="animation-delay:-4.0s"><span>07</span>Websites &amp; SEO</a></div></div><div class="stg"><div class="sd" style="background:#FCB608;color:#000;animation-delay:0.0s"><svg viewBox="0 0 400 360" aria-hidden="true"><polygon points="70,10 330,10 390,180 330,350 70,350 10,180" fill="none" stroke="#fff" stroke-width="4"></polygon></svg><div class="cut"><div class="b"></div><img class="a" src="assets/tba-logo.png" alt="" style="transform:rotate(-14deg)"><svg class="p" viewBox="0 0 200 200" aria-hidden="true"><rect x="20" y="70" width="90" height="110" rx="6" fill="#FCB608" stroke="#000" stroke-width="4" transform="rotate(-10 65 125)"></rect><rect x="60" y="50" width="90" height="110" rx="6" fill="#C41E24" stroke="#000" stroke-width="4" transform="rotate(4 105 105)"></rect><rect x="100" y="30" width="90" height="120" rx="6" fill="#fff" stroke="#000" stroke-width="4" transform="rotate(14 145 90)"></rect><text x="116" y="108" font-family="Hammersmith One" font-size="44" fill="#000" transform="rotate(14 145 90)">Aa</text></svg><div class="t">Strategy</div></div><div class="cap">Brand consulting &amp; identity</div></div><div class="sd" style="background:#C41E24;color:#fff;animation-delay:-24.0s"><svg viewBox="0 0 400 360" aria-hidden="true"><polygon points="70,10 330,10 390,180 330,350 70,350 10,180" fill="none" stroke="#fff" stroke-width="4"></polygon></svg><div class="cut"><div class="b"></div><img class="a" src="assets/tba-logo.png" alt="" style="transform:rotate(10deg)"><svg class="p" viewBox="0 0 200 200" aria-hidden="true"><path d="M100 60 C70 40 30 44 15 56 V170 C30 160 70 158 100 176 Z" fill="#fff" stroke="#000" stroke-width="4"></path><path d="M100 60 C130 40 170 44 185 56 V170 C170 160 130 158 100 176 Z" fill="#FCB608" stroke="#000" stroke-width="4"></path><path d="M34 84 H84 M34 104 H84 M34 124 H78 M118 84 H168 M118 104 H168 M118 124 H160" stroke="#000" stroke-width="4"></path></svg><div class="t">Story</div></div><div class="cap">Content &amp; creator marketing</div></div><div class="sd" style="background:#F0F5FA;color:#000;animation-delay:-20.0s"><svg viewBox="0 0 400 360" aria-hidden="true"><polygon points="70,10 330,10 390,180 330,350 70,350 10,180" fill="none" stroke="#000" stroke-width="4"></polygon></svg><div class="cut"><div class="b"></div><img class="a" src="assets/tba-logo.png" alt="" style="transform:rotate(-6deg)"><svg class="p" viewBox="0 0 200 200" aria-hidden="true"><rect x="55" y="12" width="92" height="170" rx="16" fill="#fff" stroke="#000" stroke-width="4"></rect><rect x="66" y="36" width="70" height="104" rx="4" fill="#FCB608" stroke="#000" stroke-width="3"></rect><path d="M101 118 l-22 -22 a13 13 0 0 1 22 -14 a13 13 0 0 1 22 14z" fill="#C41E24" stroke="#000" stroke-width="3"></path><rect x="150" y="48" width="44" height="28" rx="8" fill="#C41E24" stroke="#000" stroke-width="3"></rect><rect x="8" y="96" width="44" height="28" rx="8" fill="#fff" stroke="#000" stroke-width="3"></rect></svg><div class="t">Community</div></div><div class="cap">Social media &amp; community</div></div><div class="sd" style="background:#000;color:#fff;animation-delay:-16.0s"><svg viewBox="0 0 400 360" aria-hidden="true"><polygon points="70,10 330,10 390,180 330,350 70,350 10,180" fill="none" stroke="#FCB608" stroke-width="4"></polygon></svg><div class="cut"><div class="b"></div><img class="a" src="assets/tba-logo.png" alt="" style="transform:rotate(16deg)"><svg class="p" viewBox="0 0 200 200" aria-hidden="true"><path d="M30 90 L130 40 V160 L30 120 Z" fill="#FCB608" stroke="#000" stroke-width="4"></path><rect x="14" y="88" width="24" height="34" rx="4" fill="#fff" stroke="#000" stroke-width="4"></rect><path d="M148 70 q20 30 0 60 M166 52 q32 48 0 96 M184 36 q42 64 0 128" fill="none" stroke="#fff" stroke-width="5"></path><rect x="40" y="124" width="24" height="46" rx="4" fill="#C41E24" stroke="#000" stroke-width="4"></rect></svg><div class="t">Campaign</div></div><div class="cap">Integrated marketing campaigns</div></div><div class="sd" style="background:#B5820B;color:#fff;animation-delay:-12.0s"><svg viewBox="0 0 400 360" aria-hidden="true"><polygon points="70,10 330,10 390,180 330,350 70,350 10,180" fill="none" stroke="#fff" stroke-width="4"></polygon></svg><div class="cut"><div class="b"></div><img class="a" src="assets/tba-logo.png" alt="" style="transform:rotate(-10deg)"><svg class="p" viewBox="0 0 200 200" aria-hidden="true"><rect x="20" y="120" width="30" height="60" fill="#fff" stroke="#000" stroke-width="4"></rect><rect x="62" y="92" width="30" height="88" fill="#FCB608" stroke="#000" stroke-width="4"></rect><rect x="104" y="62" width="30" height="118" fill="#fff" stroke="#000" stroke-width="4"></rect><rect x="146" y="30" width="30" height="150" fill="#C41E24" stroke="#000" stroke-width="4"></rect><path d="M24 96 L84 66 L112 44 L168 14" fill="none" stroke="#000" stroke-width="5"></path><path d="M152 12 H172 V32" fill="none" stroke="#000" stroke-width="5"></path></svg><div class="t">Performance</div></div><div class="cap">Performance marketing</div></div><div class="sd" style="background:#FCB608;color:#000;animation-delay:-8.0s"><svg viewBox="0 0 400 360" aria-hidden="true"><polygon points="70,10 330,10 390,180 330,350 70,350 10,180" fill="none" stroke="#fff" stroke-width="4"></polygon></svg><div class="cut"><div class="b"></div><img class="a" src="assets/tba-logo.png" alt="" style="transform:rotate(8deg)"><svg class="p" viewBox="0 0 200 200" aria-hidden="true"><rect x="14" y="60" width="172" height="110" rx="6" fill="#fff" stroke="#000" stroke-width="4"></rect><path d="M14 90 H186 M14 140 H186" stroke="#000" stroke-width="4"></path><path d="M14 60 l18 -26 h22 l-18 26 M58 60 l18 -26 h22 l-18 26 M102 60 l18 -26 h22 l-18 26 M146 60 l18 -26 h22 l-18 26" fill="#000" stroke="#000" stroke-width="4"></path><path d="M84 100 l34 18 l-34 18 z" fill="#C41E24" stroke="#000" stroke-width="4"></path></svg><div class="t">Film</div></div><div class="cap">Films &amp; audiovisual production</div></div><div class="sd" style="background:#C41E24;color:#fff;animation-delay:-4.0s"><svg viewBox="0 0 400 360" aria-hidden="true"><polygon points="70,10 330,10 390,180 330,350 70,350 10,180" fill="none" stroke="#fff" stroke-width="4"></polygon></svg><div class="cut"><div class="b"></div><img class="a" src="assets/tba-logo.png" alt="" style="transform:rotate(-18deg)"><svg class="p" viewBox="0 0 200 200" aria-hidden="true"><rect x="14" y="30" width="150" height="120" rx="8" fill="#fff" stroke="#000" stroke-width="4"></rect><path d="M14 58 H164" stroke="#000" stroke-width="4"></path><circle cx="32" cy="44" r="5" fill="#C41E24"></circle><circle cx="48" cy="44" r="5" fill="#FCB608"></circle><rect x="28" y="72" width="70" height="60" fill="#FCB608" stroke="#000" stroke-width="3"></rect><circle cx="150" cy="130" r="30" fill="#F0F5FA" fill-opacity=".9" stroke="#000" stroke-width="6"></circle><path d="M172 152 L196 180" stroke="#000" stroke-width="8"></path></svg><div class="t">Search</div></div><div class="cap">Websites &amp; SEO</div></div></div></div></section>
+<section class="sx rmap" style="border-top:2px solid #000"><div class="lb">How it connects</div><h2 class="h rv" style="font-size:clamp(36px,5vw,76px);margin:16px 0 36px">One road, seven stops.</h2>
+<div class="rm-wrap rv"><picture><source type="image/webp" srcset="assets/img/services-roadmap-1440.webp 1440w, assets/img/services-roadmap-2880.webp 2880w" sizes="(max-width:1440px) 100vw, 1328px"><img src="assets/img/services-roadmap-2880.jpg" width="2880" height="1520" alt="Roadmap connecting The Brand’s Amma services with pins" loading="lazy" decoding="async"></picture><a class="pin-l l" href="service-brand.html" style="left:22.22%;top:22.57%"><span class="n">01</span><span class="t">Brand consulting &amp; identity</span></a><a class="pin-l l" href="service-content.html" style="left:32.33%;top:46.64%"><span class="n">02</span><span class="t">Content &amp; creator marketing</span></a><a class="pin-l b" href="service-social.html" style="left:40.69%;top:78.75%"><span class="n">03</span><span class="t">Social media &amp; community</span></a><a class="pin-l b" href="service-web.html" style="left:59.13%;top:80.39%"><span class="n">04</span><span class="t">Websites &amp; SEO</span></a><a class="pin-l r" href="service-films.html" style="left:66.49%;top:60.26%"><span class="n">05</span><span class="t">Films &amp; audiovisual production</span></a><a class="pin-l r" href="service-performance.html" style="left:73.51%;top:40.59%"><span class="n">06</span><span class="t">Performance marketing</span></a><a class="pin-l r" href="service-campaigns.html" style="left:66.18%;top:18.42%"><span class="n">07</span><span class="t">Integrated marketing campaigns</span></a></div>
+<ol class="rm-list"><li><a href="service-brand.html"><span>01</span>Brand consulting &amp; identity</a></li><li><a href="service-content.html"><span>02</span>Content &amp; creator marketing</a></li><li><a href="service-social.html"><span>03</span>Social media &amp; community</a></li><li><a href="service-web.html"><span>04</span>Websites &amp; SEO</a></li><li><a href="service-films.html"><span>05</span>Films &amp; audiovisual production</a></li><li><a href="service-performance.html"><span>06</span>Performance marketing</a></li><li><a href="service-campaigns.html"><span>07</span>Integrated marketing campaigns</a></li></ol></section>
+<section class="mono"><input type="radio" name="sv" id="s1" checked="" aria-label="Service 1"><input type="radio" name="sv" id="s2" aria-label="Service 2"><input type="radio" name="sv" id="s3" aria-label="Service 3"><input type="radio" name="sv" id="s4" aria-label="Service 4"><input type="radio" name="sv" id="s5" aria-label="Service 5"><input type="radio" name="sv" id="s6" aria-label="Service 6"><input type="radio" name="sv" id="s7" aria-label="Service 7"><div class="pn"></div><div class="slds"><div class="si i1"><div class="tx"><div class="h" style="font-size:42px">Brand consulting &amp; identity</div><div class="dots" style="margin:22px 0;max-width:340px"></div><p style="font-size:18px;line-height:1.6;margin:0">Get clear on who should choose you, why they would and how your brand should look and sound when they find you.</p><a class="rd" href="service-brand.html">Read more</a></div><span class="nm">01</span><label class="nx" for="s2" aria-label="Next service">→</label><div class="ill"><picture><source type="image/webp" srcset="assets/img/icon-brand-360.webp 360w, assets/img/icon-brand-720.webp 720w" sizes="240px"><img src="assets/img/icon-brand-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div><div class="si i2"><div class="tx"><div class="h" style="font-size:42px">Content &amp; creator marketing</div><div class="dots" style="margin:22px 0;max-width:340px"></div><p style="font-size:18px;line-height:1.6;margin:0">Turn what your brand knows into stories people want to read, watch or hear from someone they trust.</p><a class="rd" href="service-content.html">Read more</a></div><span class="nm">02</span><label class="nx" for="s3" aria-label="Next service">→</label><div class="ill"><picture><source type="image/webp" srcset="assets/img/icon-content-360.webp 360w, assets/img/icon-content-720.webp 720w" sizes="240px"><img src="assets/img/icon-content-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div><div class="si i3"><div class="tx"><div class="h" style="font-size:42px">Social media &amp; community</div><div class="dots" style="margin:22px 0;max-width:340px"></div><p style="font-size:18px;line-height:1.6;margin:0">Give people a reason to follow you on an ordinary Tuesday, and someone worth talking to when they do.</p><a class="rd" href="service-social.html">Read more</a></div><span class="nm">03</span><label class="nx" for="s4" aria-label="Next service">→</label><div class="ill"><picture><source type="image/webp" srcset="assets/img/icon-social-360.webp 360w, assets/img/icon-social-720.webp 720w" sizes="240px"><img src="assets/img/icon-social-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div><div class="si i4"><div class="tx"><div class="h" style="font-size:42px">Integrated marketing campaigns</div><div class="dots" style="margin:22px 0;max-width:340px"></div><p style="font-size:18px;line-height:1.6;margin:0">Give a launch, a festive season or a live event one idea that holds together across media and on the ground.</p><a class="rd" href="service-campaigns.html">Read more</a></div><span class="nm">04</span><label class="nx" for="s5" aria-label="Next service">→</label><div class="ill"><picture><source type="image/webp" srcset="assets/img/icon-campaigns-360.webp 360w, assets/img/icon-campaigns-720.webp 720w" sizes="240px"><img src="assets/img/icon-campaigns-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div><div class="si i5"><div class="tx"><div class="h" style="font-size:42px">Performance marketing</div><div class="dots" style="margin:22px 0;max-width:340px"></div><p style="font-size:18px;line-height:1.6;margin:0">Put Google and Meta to work against a business goal, then follow what happens after the click.</p><a class="rd" href="service-performance.html">Read more</a></div><span class="nm">05</span><label class="nx" for="s6" aria-label="Next service">→</label><div class="ill"><picture><source type="image/webp" srcset="assets/img/icon-performance-360.webp 360w, assets/img/icon-performance-720.webp 720w" sizes="240px"><img src="assets/img/icon-performance-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div><div class="si i6"><div class="tx"><div class="h" style="font-size:42px">Films &amp; audiovisual production</div><div class="dots" style="margin:22px 0;max-width:340px"></div><p style="font-size:18px;line-height:1.6;margin:0">Find the story your brand has a right to tell. Shape it into a film someone will stay to watch.</p><a class="rd" href="service-films.html">Read more</a></div><span class="nm">06</span><label class="nx" for="s7" aria-label="Next service">→</label><div class="ill"><picture><source type="image/webp" srcset="assets/img/icon-films-360.webp 360w, assets/img/icon-films-720.webp 720w" sizes="240px"><img src="assets/img/icon-films-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div><div class="si i7"><div class="tx"><div class="h" style="font-size:42px">Websites &amp; SEO</div><div class="dots" style="margin:22px 0;max-width:340px"></div><p style="font-size:18px;line-height:1.6;margin:0">Help the right people find you in search and do what they came to do once they land.</p><a class="rd" href="service-web.html">Read more</a></div><span class="nm">07</span><label class="nx" for="s1" aria-label="Next service">→</label><div class="ill"><picture><source type="image/webp" srcset="assets/img/icon-web-360.webp 360w, assets/img/icon-web-720.webp 720w" sizes="240px"><img src="assets/img/icon-web-360.png" width="360" height="360" alt="" loading="lazy" decoding="async"></picture></div></div></div><div class="pgn"><label class="p1" for="s1" aria-label="Service 1"></label><label class="p2" for="s2" aria-label="Service 2"></label><label class="p3" for="s3" aria-label="Service 3"></label><label class="p4" for="s4" aria-label="Service 4"></label><label class="p5" for="s5" aria-label="Service 5"></label><label class="p6" for="s6" aria-label="Service 6"></label><label class="p7" for="s7" aria-label="Service 7"></label></div></section>
+<section class="sx" style="background:#FCB608;border-top:2px solid #000"><div class="col"><h2 class="h rv" style="font-size:clamp(40px,5.5vw,84px)">Need a team around the business?</h2><div class="rv"><p style="font-size:19px;line-height:1.6;margin:0 0 32px">We can take on a defined project or work alongside your team over time. Our creative subscription brings together social creatives, digital banners and consulting time with Amma. Tell us what keeps landing on your desk and we’ll work out the right fit.</p><a class="btn" href="index.html#brief">Talk through your brief</a></div></div></section>
+<footer class="sf" aria-label="Site footer">
+<div class="sf-bar" aria-hidden="true"><div class="sf-mq"><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span><span>Brand thinking<i>✦</i></span><span>Brand building<i>✦</i></span><span>Not your average agency<i>✦</i></span><span>India · Europe · Kenya<i>✦</i></span></div></div>
+<div class="sf-in">
+<div class="sf-top">
+<div class="sf-brand"><a href="index.html" class="sf-logo" aria-label="The Brand’s Amma home"><img src="assets/tba-logo.png" alt="" width="60" height="64"></a>
+<p class="sf-name">The Brand’s Amma</p><p class="sf-tag">Brand thinking, brand building.<br>Not your average agency.</p><p class="sf-loc">India · Europe · Kenya</p></div>
+<div class="sf-cta"><p class="sf-big">Got a brief?<br>Bring it to Amma.</p><a class="sf-btn" href="index.html#brief">Talk to Amma<span class="ar" aria-hidden="true">→</span></a></div>
+</div>
+<div class="sf-cols">
+<nav aria-label="Explore"><p class="sf-h">Explore</p><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="index.html#work">Work</a><a href="index.html#brief">Contact</a></nav>
+<nav aria-label="Services"><p class="sf-h">Services</p><a href="service-brand.html">Brand consulting &amp; identity</a><a href="service-content.html">Content &amp; creator marketing</a><a href="service-social.html">Social media &amp; community</a><a href="service-campaigns.html">Integrated marketing campaigns</a><a href="service-performance.html">Performance marketing</a><a href="service-films.html">Films &amp; audiovisual production</a><a href="service-web.html">Websites &amp; SEO</a></nav>
+<div><p class="sf-h">Say hello</p><a href="index.html#brief">Send us your brief</a><a href="#" class="sf-todo">LinkedIn</a><a href="#" class="sf-todo">Instagram</a><span class="sf-muted">[ email coming soon ]</span></div>
+</div>
+<div class="sf-bot"><span>© 2026 The Brand’s Amma. All rights reserved.</span><a href="#top" class="sf-up">Back to top <span>↑</span></a></div>
+</div>
+</footer>
+</div>
+<script src="assets/menu.js?v=4"></script>
+<script src="assets/premium.js?v=4"></script>
+</body></html>
